@@ -4,7 +4,7 @@
 
 package:
   name: r-oce
-  version: {{ version.replace("-", "_") }}
+  version: "{{ version.replace("-", "_") }}"
 
 source:
   fn: oce_{{ version }}.tar.gz
