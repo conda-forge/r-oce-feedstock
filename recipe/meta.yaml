@@ -4,7 +4,7 @@
 
 package:
   name: r-oce
-  version: {{ version.replace("-", "_") }}
+  version: "{{ version.replace("-", "_") }}"
 
 source:
   fn: oce_{{ version }}.tar.gz
@@ -14,7 +14,7 @@ source:
   sha256: a280dd3a67855f4d768080df8d3a8e5d19572669ddb29889168a0edd95a2c917
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
